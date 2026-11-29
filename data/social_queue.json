@@ -1,5 +1,5 @@
 {
-  "last_scheduled_at": "2026-11-18T14:03:26Z",
+  "last_scheduled_at": "2026-11-29T16:02:28Z",
   "posts": [
     {
       "title": "Agentic Workflows in 2026",
@@ -28658,6 +28658,20 @@
       "scheduled_at": "2026-11-18T14:03:26Z",
       "status": "posting",
       "claimed_at": "2026-11-18T15:22:13Z"
+    },
+    {
+      "title": "Hands-on Build Guide: Custom 4-bit Weight-only Quantization Engine with GGUF-style Block Scaling in Pure NumPy",
+      "url": "https://martinuke0.github.io/posts/2026-11-29-hands-on-build-guide-custom-4-bit-weight-only-quantization-engine-with-gguf-styl/",
+      "social_hook": "> TL;DR — This post walks you through building a pure‑NumPy 4‑bit weight‑only quantizer with GGUF‑style block scaling, giving you a runnable portfolio project that signals systems‑level engineering skill and a clear path to production features like persistence and benchmarking.\n\nImplementing low‑bit quantization from scratch is a great way to demonstrate how neural‑network weights are compressed, how memory‑layout tricks affect speed, and how to engineer a small but complete library that can be imported like any other ML utility. In the following sections you’ll see the full design, step‑by‑step NumPy code, testing procedures, and a roadmap that turns the toy into a production‑ready component.\n\nA hiring manager scanning a CV wants concrete evidence that you understand the full stack: from model internals to memory‑aware data structures, from performance‑critical loops to observability tooling. This project signals several high‑value competencies:",
+      "tags": [
+        "numpy",
+        "quantization",
+        "ml",
+        "cv",
+        "python"
+      ],
+      "scheduled_at": "2026-11-29T16:02:28Z",
+      "status": "pending"
     }
   ]
 }
