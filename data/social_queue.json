@@ -1,5 +1,5 @@
 {
-  "last_scheduled_at": "2026-11-18T14:03:26Z",
+  "last_scheduled_at": "2026-11-29T20:02:35Z",
   "posts": [
     {
       "title": "Agentic Workflows in 2026",
@@ -28658,6 +28658,19 @@
       "scheduled_at": "2026-11-18T14:03:26Z",
       "status": "posting",
       "claimed_at": "2026-11-18T15:22:13Z"
+    },
+    {
+      "title": "Building a HNSW Vector Index from Scratch: A Hands‑On Portfolio Project",
+      "url": "https://martinuke0.github.io/posts/2026-11-29-building-a-hnsw-vector-index-from-scratch-a-handson-portfolio-project/",
+      "social_hook": "> TL;DR — In this post we build a minimal yet functional HNSW vector index in Go, supporting incremental insertions and fast ANN search, giving you a tangible portfolio piece that demonstrates graph data structures, production‑grade algorithms, and performance tuning — skills that hiring managers love.\n\nBuilding a portfolio project that hiring managers notice requires more than a toy script; it needs to showcase real systems thinking, concrete code, and measurable performance. A HNSW (Hierarchical Navigable Small World) index ticks those boxes: it’s the backbone of many production vector stores, and implementing it from the ground up lets you discuss graph construction, memory layout, concurrency, and benchmarking in depth. In the following sections you’ll create a runnable Go implementation, explore why it matters on a CV, walk through the architecture, write the core logic step‑by‑step, test it locally, and chart a roadmap to turn the toy into a senior‑level component.\n\n- Graph‑algorithm fluency – You’ll design and traverse a hierarchical graph, demonstrating understanding of skip‑list‑style layering, entry‑point navigation, and probabilistic connectivity.",
+      "tags": [
+        "hnsw",
+        "vector-search",
+        "ann",
+        "go"
+      ],
+      "scheduled_at": "2026-11-29T20:02:35Z",
+      "status": "pending"
     }
   ]
 }
