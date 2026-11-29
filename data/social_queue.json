@@ -1,5 +1,5 @@
 {
-  "last_scheduled_at": "2026-11-18T14:03:26Z",
+  "last_scheduled_at": "2026-11-29T11:02:28Z",
   "posts": [
     {
       "title": "Agentic Workflows in 2026",
@@ -28658,6 +28658,20 @@
       "scheduled_at": "2026-11-18T14:03:26Z",
       "status": "posting",
       "claimed_at": "2026-11-18T15:22:13Z"
+    },
+    {
+      "title": "Build a Flash Attention Kernel from Scratch with Pure NumPy",
+      "url": "https://martinuke0.github.io/posts/2026-11-29-build-a-flash-attention-kernel-from-scratch-with-pure-numpy/",
+      "social_hook": "> TL;DR — In this post we build a minimal flash‑attention kernel in pure NumPy using online (chunk‑wise) softmax and tile‑based tiling, achieving O(n) memory and runnable code you can benchmark in seconds.\n\nImplementing a flash‑attention kernel from scratch is one of the most effective portfolio projects for engineers targeting ML infrastructure, performance engineering, or systems‑focused roles. It forces you to grapple with memory‑bound computation, incremental reduction, and tiling strategies that appear in real production kernels (e.g., FlashAttention, cuDNN attention). Moreover, the entire implementation fits in a few dozen lines of NumPy, yet the resulting code demonstrates the same IO‑aware patterns used in high‑performance libraries, making it a concrete talking point in interviews and performance reviews.\n\n- Low‑level optimization skill – You show you can reduce memory traffic from O(N²) to O(N) by tiling and online softmax, a pattern that directly maps to production attention kernels.",
+      "tags": [
+        "numpy",
+        "attention",
+        "machine-learning",
+        "performance",
+        "side-project"
+      ],
+      "scheduled_at": "2026-11-29T11:02:28Z",
+      "status": "pending"
     }
   ]
 }
