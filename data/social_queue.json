@@ -1,5 +1,5 @@
 {
-  "last_scheduled_at": "2026-11-18T14:03:26Z",
+  "last_scheduled_at": "2026-11-29T23:01:46Z",
   "posts": [
     {
       "title": "Agentic Workflows in 2026",
@@ -28658,6 +28658,20 @@
       "scheduled_at": "2026-11-18T14:03:26Z",
       "status": "posting",
       "claimed_at": "2026-11-18T15:22:13Z"
+    },
+    {
+      "title": "Designing a Two-Tier Redis Cache with Write-Behind Invalidation for Read-Heavy APIs",
+      "url": "https://martinuke0.github.io/posts/2026-11-29-designing-a-two-tier-redis-cache-with-write-behind-invalidation-for-read-heavy-a/",
+      "social_hook": "> TL;DR — A two‑tier Redis cache pairs an in‑memory front‑tier with a durable back‑tier, and write‑behind invalidation pushes updates to the back‑tier only when the front‑tier evicts stale entries, keeping read latency low while preserving eventual consistency for read‑heavy APIs.\n\nIn modern API‑driven systems, read traffic often outweighs writes by an order of magnitude. Caching is the primary lever to keep response times sub‑millisecond, but a naïve single‑tier cache can become a bottleneck when write workloads outpace eviction or when data must remain consistent across multiple services. This article walks through a two‑tier Redis design that adds a write‑behind invalidation layer, explains how the architecture scales, and offers concrete patterns you can adopt today.\n\nRead‑heavy APIs—such as user‑profile lookups, feed rendering, or product‑detail pages—benefit enormously from aggressive caching. The challenge is threefold:",
+      "tags": [
+        "redis",
+        "cache",
+        "api",
+        "write-behind",
+        "invalidation"
+      ],
+      "scheduled_at": "2026-11-29T23:01:46Z",
+      "status": "pending"
     }
   ]
 }
