@@ -1,5 +1,5 @@
 {
-  "last_scheduled_at": "2026-11-29T14:02:12Z",
+  "last_scheduled_at": "2026-11-18T14:03:26Z",
   "posts": [
     {
       "title": "Agentic Workflows in 2026",
@@ -28594,8 +28594,7 @@
         "side-project"
       ],
       "scheduled_at": "2026-11-01T02:03:39Z",
-      "status": "posting",
-      "claimed_at": "2026-11-29T13:58:41Z"
+      "status": "pending"
     },
     {
       "title": "Deep Dive into WebAssembly Compilation: Wasmtime's Cranelift Backend",
@@ -28659,20 +28658,6 @@
       "scheduled_at": "2026-11-18T14:03:26Z",
       "status": "posting",
       "claimed_at": "2026-11-18T15:22:13Z"
-    },
-    {
-      "title": "Hands-On Build Guide: Paged Attention KV Cache Manager with Block Allocation and Copy-on-Write in Pure Python",
-      "url": "https://martinuke0.github.io/posts/2026-11-29-hands-on-build-guide-paged-attention-kv-cache-manager-with-block-allocation-and/",
-      "social_hook": "> TL;DR — You can build a minimal paged attention KV cache manager in pure Python with block allocation and copy‑on‑write, gaining hands‑on experience in memory‑layout design that interviewers love. The implementation fits in a single file, runs benchmarks, and serves as a concrete talking point for systems‑engineer roles.\n\nThis post walks through creating a from‑scratch, pure‑Python paged attention key‑value cache manager that mimics the block‑level allocation and copy‑on‑write (CoW) strategies used in production LLM serving systems. The project is small enough to complete in an afternoon yet substantial enough to discuss memory‑management patterns, block-level CoW, and performance‑critical design decisions in an interview or on a CV.\n\nEmployers scanning CVs for systems‑engineer or ML‑infra roles look for concrete evidence that you understand how data moves through memory, how caches are structured, and how to trade off latency vs. throughput. This project signals:",
-      "tags": [
-        "python",
-        "systems",
-        "cv",
-        "cache",
-        "architecture"
-      ],
-      "scheduled_at": "2026-11-29T14:02:12Z",
-      "status": "pending"
     }
   ]
 }
