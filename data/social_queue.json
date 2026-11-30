@@ -1,5 +1,5 @@
 {
-  "last_scheduled_at": "2026-11-30T16:02:57Z",
+  "last_scheduled_at": "2026-11-18T14:03:26Z",
   "posts": [
     {
       "title": "Agentic Workflows in 2026",
@@ -28594,8 +28594,7 @@
         "side-project"
       ],
       "scheduled_at": "2026-11-01T02:03:39Z",
-      "status": "posting",
-      "claimed_at": "2026-11-30T16:02:57Z"
+      "status": "pending"
     },
     {
       "title": "Deep Dive into WebAssembly Compilation: Wasmtime's Cranelift Backend",
@@ -28659,20 +28658,6 @@
       "scheduled_at": "2026-11-18T14:03:26Z",
       "status": "posting",
       "claimed_at": "2026-11-18T15:22:13Z"
-    },
-    {
-      "title": "From-Scratch Safetensors & GGUF Weight Loader in Pure Python",
-      "url": "https://martinuke0.github.io/posts/2026-11-30-from-scratch-safetensors-gguf-weight-loader-in-pure-python/",
-      "social_hook": "> TL;DR — In this post we build a minimal pure‑Python loader that maps safetensors/ GGUF weight files via mmap, parses dtype/endianness headers, and performs on‑the‑fly Q4_K/Q5_K dequantization. The result is a zero‑copy tensor view you can feed directly into NumPy or a framework, showcasing low‑level systems skill for ML‑focused roles.\n\nBuilding a custom weight loader from scratch might sound like over‑engineering, but for an engineer aiming at ML infrastructure or tooling roles it’s a concise way to demonstrate mastery of memory‑mapped I/O, binary format parsing, and on‑device dequantization—all without leaving the Python ecosystem.\n\nHiring managers for ML‑centric roles (deep‑learning engineer, systems engineer, tooling specialist) scan for concrete evidence that you can operate close to the metal. This project signals several differentiators:",
-      "tags": [
-        "python",
-        "ml",
-        "safetensors",
-        "gguf",
-        "mmap"
-      ],
-      "scheduled_at": "2026-11-30T16:02:57Z",
-      "status": "pending"
     }
   ]
 }
