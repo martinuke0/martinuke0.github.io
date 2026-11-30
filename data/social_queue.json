@@ -1,5 +1,5 @@
 {
-  "last_scheduled_at": "2026-11-30T12:02:29Z",
+  "last_scheduled_at": "2026-11-18T14:03:26Z",
   "posts": [
     {
       "title": "Agentic Workflows in 2026",
@@ -28594,8 +28594,7 @@
         "side-project"
       ],
       "scheduled_at": "2026-11-01T02:03:39Z",
-      "status": "posting",
-      "claimed_at": "2026-11-30T12:01:21Z"
+      "status": "pending"
     },
     {
       "title": "Deep Dive into WebAssembly Compilation: Wasmtime's Cranelift Backend",
@@ -28659,21 +28658,6 @@
       "scheduled_at": "2026-11-18T14:03:26Z",
       "status": "posting",
       "claimed_at": "2026-11-18T15:22:13Z"
-    },
-    {
-      "title": "From‑Scratch GPTQ int4/int8 Post‑Training Quantizer with Group‑Wise Scales and Hessian Error Compensation",
-      "url": "https://martinuke0.github.io/posts/2026-11-30-fromscratch-gptq-int4int8-posttraining-quantizer-with-groupwise-scales-and-hessi/",
-      "social_hook": "> TL;DR — In this post we build a pure‑NumPy GPTQ quantizer that produces int4/int8 weights with group‑wise scales and Hessian‑based error compensation, and we embed a fake‑quant matmul kernel so the model can be loaded and run in any NumPy‑compatible pipeline. The result is a portable, from‑scratch quantization tool you can showcase on a CV.\n\nThis guide walks you through every layer of a functional GPTQ implementation using only NumPy, turning a research‑level post‑training quantization pipeline into a tangible, runnable project that signals systems competence to hiring managers.\n\nEmployers hunting for ML‑systems talent value candidates who can bridge research prototypes and production‑ready code. This project demonstrates:",
-      "tags": [
-        "gptq",
-        "quantization",
-        "numpy",
-        "ml",
-        "cv",
-        "post-training"
-      ],
-      "scheduled_at": "2026-11-30T12:02:29Z",
-      "status": "pending"
     }
   ]
 }
