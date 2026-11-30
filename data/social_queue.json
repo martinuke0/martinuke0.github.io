@@ -1,5 +1,5 @@
 {
-  "last_scheduled_at": "2026-11-30T15:03:22Z",
+  "last_scheduled_at": "2026-11-18T14:03:26Z",
   "posts": [
     {
       "title": "Agentic Workflows in 2026",
@@ -28594,8 +28594,7 @@
         "side-project"
       ],
       "scheduled_at": "2026-11-01T02:03:39Z",
-      "status": "posting",
-      "claimed_at": "2026-11-30T15:01:38Z"
+      "status": "pending"
     },
     {
       "title": "Deep Dive into WebAssembly Compilation: Wasmtime's Cranelift Backend",
@@ -28659,20 +28658,6 @@
       "scheduled_at": "2026-11-18T14:03:26Z",
       "status": "posting",
       "claimed_at": "2026-11-18T15:22:13Z"
-    },
-    {
-      "title": "Build a FlashAttention Kernel from Scratch in Pure Python",
-      "url": "https://martinuke0.github.io/posts/2026-11-30-build-a-flashattention-kernel-from-scratch-in-pure-python/",
-      "social_hook": "> TL;DR — We implement a minimal FlashAttention kernel in pure Python using tile‑wise softmax and reuse of activations, achieving O(n) memory and speed‑up over naive attention. The code runs on CPU and can be prototyped in under 50 lines, giving you a tangible project that signals low‑level optimization skill to hiring managers.\n\nFlashAttention is a memory‑efficient exact‑approximation of softmax‑attention that avoids materialising the full N×N attention matrix. In this post we build a from‑scratch pure‑Python implementation that uses tiling and an online softmax, walk through the math, and produce runnable code you can drop into a notebook or script. By the end you’ll have a compact kernel, a test suite, and a clear roadmap to production‑grade extensions.\n\n- Low‑level optimization skill – Implementing tiling, online softmax, and reuse of intermediate activations demonstrates you can squeeze performance out of vanilla hardware without exotic libraries.",
-      "tags": [
-        "python",
-        "deep-learning",
-        "optimization",
-        "cv",
-        "side-project"
-      ],
-      "scheduled_at": "2026-11-30T15:03:22Z",
-      "status": "pending"
     }
   ]
 }
